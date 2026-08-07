@@ -6,6 +6,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![Transformers](https://img.shields.io/badge/Transformers-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
 [![uv](https://img.shields.io/badge/uv-DEFF5B?logo=uv&logoColor=black)](https://github.com/astral-sh/uv)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
 
@@ -102,3 +103,7 @@ TokenizeCompare/
 ## Acknowledgements
 
 - Tokenization: Hugging Face `transformers` and `tokenizers`, model artifacts served via `huggingface-hub`.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
